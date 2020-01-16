@@ -3,4 +3,6 @@ I ended up not finishing the game part of my project due to the fact there was l
 
 Perhaps you should see it for yourself! [Here](https://www.youtube.com/watch?v=pwWp9IgfcNs&feature=youtu.be)
 
+Here is a quick run-through of the code and the critical path with a few explanations behind certain optimisations and choices. [Click Here](https://youtu.be/dFxsgFjpb6w)
+
 **The code will not be published until the project is marked and secured under my name**
